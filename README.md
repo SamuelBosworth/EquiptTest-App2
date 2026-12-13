@@ -1,0 +1,1 @@
+# EquiptTest-App2
